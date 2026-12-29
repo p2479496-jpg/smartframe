@@ -101,7 +101,9 @@ class _CameraScreenState extends State<CameraScreen>
           SnackBar(content: Text('No se pudo guardar: $e')));
       }
     } finally {
-      if (mounted) setState(() => busy = false);
+      if (mounted) {
+  setState(() => busy = false);
+}
     }
   }
 
